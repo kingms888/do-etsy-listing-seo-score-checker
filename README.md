@@ -1,0 +1,1 @@
+# do-etsy-listing-seo-score-checker
